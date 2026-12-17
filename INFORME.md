@@ -2,7 +2,7 @@
 
 - Publicación prevista: lun 17 may 2027 16:00 CST (sin programar; textos por aprobar).
 - Vídeo: `video/acordes-que-se-ven-9x16-v100.mp4`, 45,0 s, 1080×1920, 30 fps, audio presente.
-- MD5: `598fd9d6c6e2dace9cb8acde2c3d0d73` · 1751720 bytes.
+- MD5: `01572daaff9fd7a6953adba521b364fc` · 1747824 bytes.
 - Cifra final: Quinta = 3:2 exacto.
 - Herramienta: Simulado con Python. Audio: Síntesis propia · sin muestras (la sonificación sustituye al tema CC0).
 - Métricas medidas: `{"quinta_temperada": 1.4983, "batimiento_hz": 0.445}`

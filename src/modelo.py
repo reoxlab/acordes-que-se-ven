@@ -256,7 +256,7 @@ def modelo_acordes_que_se_ven():
             sumar(audio, nota(f, 7.6, "seno", 0.34, 2.6), inicio)
             sumar(audio, nota(f * 2, 7.6, "seno", 0.10, 2.0), inicio)
         for j, f in enumerate(freqs):
-            barras.append((f"{f:.0f} Hz".replace(".", ","), 0.35 + 0.6 * (f - 160) / 260, inicio))
+            barras.append((f"{f:.0f}", 0.35 + 0.6 * (f - 160) / 260, inicio))
     # Contraste: quinta justa 3:2 contra temperada, batimiento audible.
     sumar(audio, nota(261.63, 4.5, "seno", 0.4, 3.0), 37)
     sumar(audio, nota(261.63 * 1.5, 4.5, "seno", 0.4, 3.0), 37)
